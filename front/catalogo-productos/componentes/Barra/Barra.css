@@ -1,0 +1,29 @@
+.barra {
+  background-color: #111827;
+  color: white;
+  padding: 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.barra a {
+  color: white;
+  text-decoration: none;
+  margin-left: 15px;
+}
+
+.barra a:hover {
+  color: #38bdf8;
+}
+
+@media (max-width: 600px) {
+  .barra {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .barra a {
+    margin: 0 8px;
+  }
+}
